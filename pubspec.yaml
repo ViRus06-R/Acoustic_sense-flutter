@@ -1,0 +1,60 @@
+name: acoustic_sense
+description: "Acoustic Sense - companion app for monitoring industrial machine health from edge acoustic sensor nodes."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.5
+  dio: ^5.11.1
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.12.0
+  flutter_secure_storage: ^11.2.0
+  web_socket_channel: ^3.0.3
+  fl_chart: ^1.3.2
+  hive_ce: ^2.24.0
+  firebase_core: ^5.2.0
+  firebase_messaging: ^17.1.0
+  flutter_local_notifications: ^23.0.4
+  local_auth: ^3.0.2
+  share_plus: ^13.3.1
+  path_provider: ^2.1.6
+  csv: ^8.0.0
+  pdf: ^3.13.1
+  intl: ^0.20.3
+  timezone: ^0.11.2
+  connectivity_plus: ^7.3.2
+  shimmer: ^4.0.0
+  package_info_plus: ^10.2.2
+  material_ui: ^1.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.17.1
+  freezed: ^4.0.3
+  json_serializable: ^6.15.2
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
